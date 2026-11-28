@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Box Model</title>
+</head>
+<body>
+    <style>
+        .main-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .product-card {
+            width: 300px;
+            border: 2px double #000000;
+            padding: 20px;
+            margin: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 20px;
+            background-color: #c7f4f7;
+        }
+        .product-img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+        .product-name {
+            font-size: 24px;
+            margin: 10px 0;
+        }
+        .product-description {
+            font-size: 16px;
+        }
+       .product-button {
+            background-color: #24969c;
+            color: #ffffff;
+            font-size: 16px;
+            display: block;
+            margin: 10px auto;
+            margin-top: 20px;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 10px;
+        }
+        .product-button:hover {
+            background-color: #1e7a80;
+            cursor: pointer;
+        }
+    </style>
+</body>
+<div class="main-container">
+    <div class="product-card">
+        <img src="./shoes-img.png" alt="shoes" class="product-img">
+        <h2 class="product-name">
+            Shoes</h2>
+        <p class="product-description">
+            The shoes are made of high-quality leather and are designed for comfort and durability. They come in various
+            sizes and colors to suit your style.
+        </p>
+        <p class="product-description">
+            Price: <del>₹1000</del>₹800
+        </p>
+        <button class="product-button">Add to Cart</button>
+    </div>
+    <div class="product-card">
+        <img src="./cupimg.png" alt="shoes" class="product-img">
+        <h2 class="product-name">
+            Coffee Cup</h2>
+        <p class="product-description">
+            The coffee cup is made of ceramic and has a capacity of 350ml. It is features a sleek
+            design and is perfect for enjoying your favorite hot beverages.
+        </p>
+        <p class="product-description">
+            Price: <del>₹800</del>₹500
+        </p>
+        <button class="product-button">Add to Cart</button>
+    </div>
+    <div class="product-card">
+        <img src="./bag-img.png" alt="shoes" class="product-img">
+        <h2 class="product-name">
+            Backpack</h2>
+        <p class="product-description">
+            The backpack is made of high-quality material and is designed for comfort and durability. It comes in
+            various sizes and colors to suit your style.
+        </p>
+        <p class="product-description">
+            Price: <del>₹1500</del>₹1000
+        </p>
+        <button class="product-button">Add to Cart</button>
+    </div>
+</div>
+
+</html>
